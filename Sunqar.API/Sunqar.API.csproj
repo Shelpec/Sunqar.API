@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>079bb4ff-a009-4d96-9ba3-14f6c6796471</UserSecretsId>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<!-- ЕҢ БАСТЫ ӨЗГЕРІС: AutoMapper кеңейтімі 12.0.1 нұсқасында -->
+		<PackageReference Include="AutoMapper" Version="15.0.1" />
+		<PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+		<PackageReference Include="LLMSharp.Google.Palm" Version="1.0.2" />
+
+		<!-- Бұл жолды алып тастадық, себебі жоғарыдағы пакет оны өзімен бірге алып келеді -->
+		<!-- <PackageReference Include="AutoMapper" Version="13.0.1" /> -->
+
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.0-rc.1.24452.1" />
+		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.0-rc.1.24452.1" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.0-rc.1.24451.1">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.0-rc.1.24451.1">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference> 
+		<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.0.0-rc.1" />
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Sunqar.Core\Sunqar.Core.csproj" />
+		<ProjectReference Include="..\Sunqar.Infrastructure\Sunqar.Infrastructure.csproj" />
+	</ItemGroup>
+
+</Project>
